@@ -1,0 +1,8 @@
+pytelegrambotapi==4.23.0
+requests>=2.31.0
+# Optional AI web suggestions
+# Prefer ddgs; fallback to duckduckgo_search
+ddgs>=1.8.4
+duckduckgo_search>=5.3.1
+# Optional Groq client if you choose to enable AI refine
+# groq>=0.9.0

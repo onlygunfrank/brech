@@ -1,0 +1,83 @@
+{
+  "api_url": "https://leakosintapi.com/",
+  "api_token": "1427779208:44qPpcdJ",
+  "lang": "ar",
+  "limit": 300,
+  "maintenance": false,
+  "require_whitelist": false,
+  "admins": [
+    1427779208
+  ],
+  "whitelist": [
+    1427779208
+  ],
+  "banned": [],
+  "users": [
+    7944995778,
+    988044900,
+    1079410244,
+    1427779208,
+    8277407919,
+    6681834901,
+    711929494,
+    1436332054
+  ],
+  "blocked_terms": [
+    "07716901934",
+    "+9647716901934",
+    "7716901934",
+    "assasasw123@gmail.com",
+    "assasasw123",
+    "AliHafod123**",
+    "+9647704295675",
+    "assasasw",
+    "+9647715111533",
+    "07704295675",
+    "07715111533",
+    "9647716901934",
+    "9647715111533",
+    "7704295675"
+  ],
+  "profiles": {
+    "1427779208": {
+      "username": "@AA_bA",
+      "first_name": "FrAnK @bbr__",
+      "last_name": null
+    },
+    "7944995778": {
+      "username": null,
+      "first_name": "علي",
+      "last_name": "حافظ"
+    },
+    "988044900": {
+      "username": "@YYHHH",
+      "first_name": "SAIF",
+      "last_name": null
+    },
+    "8277407919": {
+      "username": null,
+      "first_name": "Fcc",
+      "last_name": "Cff"
+    },
+    "1436332054": {
+      "username": "@p7v77",
+      "first_name": ".",
+      "last_name": null
+    },
+    "1079410244": {
+      "username": "@ocrss",
+      "first_name": "Cobra",
+      "last_name": null
+    },
+    "6681834901": {
+      "username": "@vv600vv",
+      "first_name": "حسين الاسدي",
+      "last_name": null
+    }
+  },
+  "paid_mode": false,
+  "vip": {
+    "1427779208": 1759646250,
+    "1436332054": 1758268799
+  }
+}
